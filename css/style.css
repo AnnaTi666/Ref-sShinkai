@@ -2,7 +2,20 @@
 /* =====================================
    CONFIGURAÇÕES GERAIS
 ===================================== */
+/*Importando a fonte*/
+@font-face {
+    font-family: 'Katsu';
+    src: url("../fonte/KLASIKAP.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal; 
+}
 
+@font-face {
+    font-family: 'Katsu2';
+    src: url("../fonte/ComicNeueSansID.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
 /* Remove margens e espaçamentos padrão */
 * {
     margin: 0;
@@ -22,13 +35,16 @@ html {
 body {
 
     /* Fonte principal */
-    font-family: Arial, sans-serif;
+   font-family: 'Katsu2', sans-serif;
+   font-size: large;
+    letter-spacing: 2px;
+
 
     /* Remove a margem padrão */
     margin: 0;
 
     /* Cor de segurança do fundo */
-    background-color: #a52c0b;
+    background-color: #ED5F00;
 
     /*
        O primeiro degradê colore o fundo de cima para baixo.
@@ -38,15 +54,15 @@ body {
 
         linear-gradient(
             to bottom,
-            rgba(255, 120, 0, 0.25),
-            rgba(150, 0, 25, 0.45)
+          #f051128f,
+          #2400008f
         ),
 
         conic-gradient(
-            #f05a00 25%,
-            #a82d08 0% 50%,
-            #f05a00 0% 75%,
-            #a82d08 0%
+            #ED5F00 25%,
+            #D4310D 0% 50%,
+            #ED5F00 0% 75%,
+            #D4310D 0%
         );
 
     /* Tamanho dos quadradinhos */
@@ -65,6 +81,7 @@ body {
 
 .header {
     width: 100%;
+
 }
 
 
@@ -72,15 +89,15 @@ body {
 .banner {
 
     width: 100%;
-    min-height: 220px;
+    min-height: 320px;
 
     /* Imagem de fundo do banner */
     background-image:
         linear-gradient(
             rgba(20, 10, 10, 0.65),
-            rgba(20, 10, 10, 0.65)
+            rgba(54, 2, 2, 0.65)
         ),
-        url("../assets/banner.png");
+        url("../assets/BANNER\ TWITCH.png");
 
     background-position: center;
     background-size: cover;
@@ -96,7 +113,9 @@ body {
 /* Conteúdo do banner */
 .banner-content h1 {
 
-    font-size: 42px;
+
+    font-family: 'Katsu', sans-serif;
+    font-size: 70px;
     letter-spacing: 4px;
 
     color: white;
@@ -106,13 +125,14 @@ body {
 
 
 .banner-content p {
+    
 
     margin-top: 12px;
 
     color: #ff684d;
 
     letter-spacing: 3px;
-    font-size: 13px;
+    font-size: 15px;
 }
 
 
@@ -123,7 +143,7 @@ body {
 .navbar {
 
     width: 100%;
-    min-height: 65px;
+    min-height: 67px;
 
     background-color: #211515;
 
@@ -131,7 +151,7 @@ body {
     justify-content: space-between;
     align-items: center;
 
-    padding: 15px 8%;
+    padding: 5px 3%;
 
     position: sticky;
     top: 0;
@@ -140,14 +160,10 @@ body {
 
 
 /* Logo */
-.logo {
 
-    color: #ff6047;
-
-    text-decoration: none;
-
-    font-size: 23px;
-    font-weight: bold;
+.logo img {
+    width: 200px;
+    height: auto;
 }
 
 
@@ -168,7 +184,7 @@ body {
 
     text-decoration: none;
 
-    font-size: 13px;
+    font-size: 150%;
     font-weight: bold;
 
     transition: 0.3s;
@@ -220,6 +236,7 @@ body {
 /* Títulos das seções */
 .section-title {
 
+   
     text-align: center;
 
     margin-bottom: 45px;
@@ -244,8 +261,7 @@ body {
     width: 180px;
     height: 4px;
 
-    background-color: #ff6047;
-
+    background-color:   #ff4800;;
     margin: 12px auto;
 }
 
@@ -271,8 +287,9 @@ body {
 /* Imagem de apresentação */
 .intro-image img {
 
-    width: 240px;
-    max-width: 100%;
+    width: 200px;
+    max-width: 200px;
+    border-radius: 20%;
 
     object-fit: contain;
 }
@@ -288,22 +305,45 @@ body {
 
 
 .intro-text h3 {
-
-    font-size: 25px;
-
-    color: #ffffff;
-
-    margin-bottom: 15px;
+    font-family: 'Katsu2', sans-serif;
+   font-size: 40px;
+    color: #ff4800;
+  -webkit-text-stroke: 0;
+    text-shadow:
+        2px 0 #4d0300,
+        -2px 0 #4d0300,
+        0 2px #4d0300,
+        0 -2px #4d0300,
+        1px 1px #4d0300,
+        -1px -1px #4d0300,
+        1px -1px #4d0300,
+        -1px 1px #4d0300;
 }
 
 
 .intro-text p {
+    font-size: 20px;
+    margin-bottom: 20px;
 
-    margin-bottom: 12px;
-
-    color: #ffe1d5;
+    color: #ffffff;
+  -webkit-text-stroke: 0;
+    text-shadow:
+        2px 0 #000000,
+        -2px 0 #000000,
+        0 2px #000000,
+        0 -2px #000000,
+        1px 1px #000000,
+        -1px -1px #000000,
+        1px -1px #000000,
+        -1px 1px #000000;
+   
 }
-
+.section_intro{
+    background-color:  hwb(0 4% 92%);
+    margin-top: 40px;
+    padding: 20px;
+         
+}
 
 /* =====================================
    PORTFÓLIO
@@ -551,6 +591,7 @@ body {
 }
 
 
+
 /* =====================================
    RESPONSIVIDADE
 ===================================== */
@@ -611,3 +652,4 @@ body {
     }
 
 }
+
