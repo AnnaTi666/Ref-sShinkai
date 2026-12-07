@@ -36,7 +36,7 @@ body {
 
     /* Fonte principal */
    font-family: 'Katsu2', sans-serif;
-   font-size: large;
+   font-size: 150%;
     letter-spacing: 2px;
 
 
@@ -576,20 +576,33 @@ body {
 ===================================== */
 
 .footer {
-
     background-color: #211515;
 
-    text-align: center;
+    position: relative;
+    min-height: 180px;
 
+    text-align: center;
     padding: 25px;
 
     color: #e7c7bd;
-
     font-size: 12px;
-
     line-height: 2;
+
+    overflow: visible;
 }
 
+.gato-footer {
+    position: absolute;
+
+    width: 100%;
+    height: auto;
+
+    left: 0;
+    bottom: 0;
+
+    z-index: 2;
+    pointer-events: none;
+}
 
 
 /* =====================================
