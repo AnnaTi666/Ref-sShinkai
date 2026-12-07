@@ -1,0 +1,613 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+/* Remove margens e espaçamentos padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Rolagem suave ao clicar no menu */
+html {
+    scroll-behavior: smooth;
+}
+
+/* =====================================
+   FUNDO QUADRICULADO
+===================================== */
+
+body {
+
+    /* Fonte principal */
+    font-family: Arial, sans-serif;
+
+    /* Remove a margem padrão */
+    margin: 0;
+
+    /* Cor de segurança do fundo */
+    background-color: #a52c0b;
+
+    /*
+       O primeiro degradê colore o fundo de cima para baixo.
+       O segundo cria o padrão quadriculado.
+    */
+    background-image:
+
+        linear-gradient(
+            to bottom,
+            rgba(255, 120, 0, 0.25),
+            rgba(150, 0, 25, 0.45)
+        ),
+
+        conic-gradient(
+            #f05a00 25%,
+            #a82d08 0% 50%,
+            #f05a00 0% 75%,
+            #a82d08 0%
+        );
+
+    /* Tamanho dos quadradinhos */
+    background-size: auto, 80px 80px;
+
+    /* Faz o fundo acompanhar a tela */
+    background-attachment: fixed;
+
+    color: #ffffff;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.header {
+    width: 100%;
+}
+
+
+/* Banner superior */
+.banner {
+
+    width: 100%;
+    min-height: 220px;
+
+    /* Imagem de fundo do banner */
+    background-image:
+        linear-gradient(
+            rgba(20, 10, 10, 0.65),
+            rgba(20, 10, 10, 0.65)
+        ),
+        url("../assets/banner.png");
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* Conteúdo do banner */
+.banner-content h1 {
+
+    font-size: 42px;
+    letter-spacing: 4px;
+
+    color: white;
+
+    text-shadow: 2px 2px 5px black;
+}
+
+
+.banner-content p {
+
+    margin-top: 12px;
+
+    color: #ff684d;
+
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   MENU DE NAVEGAÇÃO
+===================================== */
+
+.navbar {
+
+    width: 100%;
+    min-height: 65px;
+
+    background-color: #211515;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 8%;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+/* Logo */
+.logo {
+
+    color: #ff6047;
+
+    text-decoration: none;
+
+    font-size: 23px;
+    font-weight: bold;
+}
+
+
+/* Lista do menu */
+.nav-links {
+
+    display: flex;
+    gap: 30px;
+
+    list-style: none;
+}
+
+
+/* Links do menu */
+.nav-links a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+/* Efeito quando passa o mouse */
+.nav-links a:hover {
+
+    color: #ff684d;
+}
+
+
+/* Botão do menu para celular */
+.menu-toggle {
+
+    display: none;
+
+    background: none;
+    border: none;
+
+    color: white;
+
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   SEÇÕES PRINCIPAIS
+===================================== */
+
+.section {
+
+    width: 100%;
+
+    padding: 65px 8%;
+
+    /*
+       IMPORTANTE:
+       As seções são transparentes.
+       Assim, o quadriculado do body aparece
+       em toda a página.
+    */
+    background: transparent;
+}
+
+
+/* Títulos das seções */
+.section-title {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+
+.section-title h2 {
+
+    font-size: 27px;
+
+    color: #ffffff;
+
+    letter-spacing: 2px;
+}
+
+
+/* Linha abaixo dos títulos */
+.section-title span {
+
+    display: block;
+
+    width: 180px;
+    height: 4px;
+
+    background-color: #ff6047;
+
+    margin: 12px auto;
+}
+
+
+/* =====================================
+   APRESENTAÇÃO
+===================================== */
+
+.intro-content {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 45px;
+
+    max-width: 900px;
+    margin: auto;
+}
+
+
+/* Imagem de apresentação */
+.intro-image img {
+
+    width: 240px;
+    max-width: 100%;
+
+    object-fit: contain;
+}
+
+
+/* Texto de apresentação */
+.intro-text {
+
+    max-width: 500px;
+
+    line-height: 1.8;
+}
+
+
+.intro-text h3 {
+
+    font-size: 25px;
+
+    color: #ffffff;
+
+    margin-bottom: 15px;
+}
+
+
+.intro-text p {
+
+    margin-bottom: 12px;
+
+    color: #ffe1d5;
+}
+
+
+/* =====================================
+   PORTFÓLIO
+===================================== */
+
+.category-title {
+
+    text-align: center;
+
+    margin: 35px 0 25px;
+}
+
+
+.category-title h3 {
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    letter-spacing: 2px;
+}
+
+
+/* Grade de imagens */
+.gallery {
+
+    display: grid;
+
+    /* Cria colunas que se adaptam à tela */
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(170px, 220px)
+    );
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-bottom: 55px;
+}
+
+
+/* Cartão de cada personagem */
+.gallery-card {
+
+    text-align: center;
+
+    padding: 12px;
+
+    background-color: rgba(35, 15, 15, 0.75);
+
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+
+/* Efeito ao passar o mouse */
+.gallery-card:hover {
+
+    transform: translateY(-8px);
+
+    background-color: rgba(35, 15, 15, 0.95);
+}
+
+
+/* Imagens dos personagens */
+.gallery-card img {
+
+    width: 100%;
+    height: 190px;
+
+    object-fit: contain;
+
+    display: block;
+
+    margin-bottom: 12px;
+}
+
+
+.gallery-card h4 {
+
+    color: #ff745b;
+
+    margin-bottom: 7px;
+}
+
+
+.gallery-card p {
+
+    font-size: 12px;
+
+    color: #e7d1ca;
+}
+
+
+/* =====================================
+   COMISSÕES
+===================================== */
+
+.section-description {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    color: #ffe1d5;
+}
+
+
+.commission-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(190px, 1fr)
+    );
+
+    gap: 25px;
+
+    max-width: 850px;
+
+    margin: auto;
+}
+
+
+.commission-card {
+
+    background-color: rgba(35, 15, 15, 0.85);
+
+    border: 1px solid rgba(255, 110, 80, 0.5);
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+
+.commission-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #ff684d;
+}
+
+
+.commission-card h3 {
+
+    color: #ff745b;
+
+    margin-bottom: 15px;
+}
+
+
+.commission-card p {
+
+    color: #ffe1d5;
+
+    margin-bottom: 20px;
+
+    line-height: 1.5;
+}
+
+
+.commission-card span {
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+
+/* =====================================
+   CONTATO
+===================================== */
+
+.contact {
+
+    text-align: center;
+}
+
+
+.contact p {
+
+    margin-bottom: 25px;
+}
+
+
+.social-links {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+
+.social-links a {
+
+    color: white;
+
+    text-decoration: none;
+
+    background-color: #a72d25;
+
+    padding: 12px 22px;
+
+    border-radius: 4px;
+
+    transition: 0.3s;
+}
+
+
+.social-links a:hover {
+
+    background-color: #ff6047;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.footer {
+
+    background-color: #211515;
+
+    text-align: center;
+
+    padding: 25px;
+
+    color: #e7c7bd;
+
+    font-size: 12px;
+
+    line-height: 2;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+/* Configurações para telas menores */
+@media (max-width: 700px) {
+
+    .banner {
+        min-height: 160px;
+    }
+
+    .banner-content h1 {
+        font-size: 27px;
+    }
+
+    /* Mostra o botão do menu */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Menu fechado por padrão */
+    .nav-links {
+
+        display: none;
+
+        position: absolute;
+
+        top: 65px;
+        left: 0;
+
+        width: 100%;
+
+        background-color: #211515;
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 25px;
+    }
+
+    /* Classe ativada pelo JavaScript */
+    .nav-links.active {
+        display: flex;
+    }
+
+    .intro-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .intro-image img {
+        width: 190px;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+}
